@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="紡ぐカレンダーは、日記、写真、家計簿、予定、健康記録など、日々の思い出をひとつにまとめるAndroidアプリです。">
+  <title>紡ぐカレンダー｜公式サイト</title>
+  <style>
+    :root{
+      color-scheme:light dark;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP",sans-serif;
+      line-height:1.8;
+      --bg:#f7f9f8;
+      --card:#fff;
+      --text:#25352f;
+      --sub:#64748b;
+      --accent:#38765c;
+      --border:#dce5df;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text)}
+    header{
+      padding:18px 24px;
+      border-bottom:1px solid var(--border);
+      background:var(--card);
+    }
+    nav{
+      max-width:960px;margin:auto;
+      display:flex;align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;gap:12px;
+    }
+    nav strong{font-size:1.15rem}
+    nav a{font-size:.9rem}
+    a{color:var(--accent)}
+    main{max-width:960px;margin:auto;padding:24px}
+    .hero{text-align:center;padding:64px 12px}
+    .hero h1{font-size:clamp(2.2rem,6vw,3.5rem);margin:0}
+    .hero .lead{font-size:1.25rem;font-weight:bold}
+    .hero p{color:var(--sub)}
+    .button{
+      display:inline-block;
+      background:#38765c;color:white;
+      padding:12px 26px;border-radius:10px;
+      text-decoration:none;font-weight:bold;
+      margin-top:16px;
+    }
+    section{margin-bottom:40px}
+    h2{font-size:1.5rem}
+    h3{margin:0 0 8px;font-size:1.1rem}
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+      gap:16px;
+    }
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:14px;padding:22px;
+    }
+    .card p{margin:0;color:var(--sub)}
+    .detail{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:14px;padding:24px;
+    }
+    footer{
+      text-align:center;
+      border-top:1px solid var(--border);
+      padding:32px 20px;
+      color:var(--sub);
+      font-size:.9rem;
+    }
+    @media(prefers-color-scheme:dark){
+      :root{
+        --bg:#101915;
+        --card:#19251f;
+        --text:#e5ede8;
+        --sub:#b1c1b8;
+        --accent:#92d5b2;
+        --border:#34483c;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <strong>紡ぐカレンダー</strong>
+    <a href="./privacy.html">プライバシーポリシー</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero">
+    <h1>紡ぐカレンダー</h1>
+    <p class="lead">毎日の記録を、ひとつの思い出に。</p>
+    <p>
+      日記、写真、家計簿、予定、睡眠、歩数。<br>
+      日々の暮らしをひとつのカレンダーにまとめ、<br>
+      大切な思い出として残すAndroidアプリです。
+    </p>
+    <a class="button"
+       href="https://play.google.com/store/apps/details?id=com.kous.tsumugucalendar">
+      Google Playで見る
+    </a>
+  </section>
+
+  <section>
+    <h2>主な機能</h2>
+    <div class="grid">
+
+      <article class="card">
+        <h3>カレンダー・日記</h3>
+        <p>日々の出来事、気分、一行日記、写真をカレンダーに記録できます。</p>
+      </article>
+
+      <article class="card">
+        <h3>家計簿・資産管理</h3>
+        <p>収入や支出、支払方法、資産残高をまとめて管理できます。</p>
+      </article>
+
+      <article class="card">
+        <h3>予定・TODO</h3>
+        <p>日々の予定や、やるべきことを管理できます。</p>
+      </article>
+
+      <article class="card">
+        <h3>健康・生活記録</h3>
+        <p>睡眠、歩数、体重など、日々の生活を記録できます。</p>
+      </article>
+
+      <article class="card">
+        <h3>GPS移動記録</h3>
+        <p>移動した場所や距離を記録し、日々の行動を振り返ることができます。</p>
+      </article>
+
+      <article class="card">
+        <h3>写真・コラージュ</h3>
+        <p>思い出の写真を保存し、コラージュとしてまとめることができます。</p>
+      </article>
+
+      <article class="card">
+        <h3>印刷・PDF保存</h3>
+        <p>毎月のカレンダーや記録をPDFにまとめ、印刷して残すことができます。</p>
+      </article>
+
+      <article class="card">
+        <h3>バックアップ・復元</h3>
+        <p>大切な記録をバックアップし、機種変更やデータ復元に利用できます。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>Googleサービスとの連携</h2>
+    <div class="detail">
+
+      <h3>Googleカレンダー</h3>
+      <p>
+        利用者が連携を許可することで、Googleカレンダーの予定を取得し、
+        紡ぐカレンダー内で確認できます。
+      </p>
+      <p>
+        Googleカレンダー連携は予定の参照を目的としています。
+        Googleカレンダー上の予定の追加・変更・削除は行いません。
+      </p>
+
+      <h3>Google Drive</h3>
+      <p>
+        利用者自身のGoogle Drive内にあるアプリ専用領域へ、
+        日記や写真などの記録をバックアップできます。
+        自動バックアップやデータ復元にも利用できます。
+      </p>
+      <p>
+        Google Drive内の一般のファイルを読み取ることはありません。
+      </p>
+
+      <p>
+        Google連携は利用者の許可に基づいて行われます。
+        取得したGoogleユーザーデータを広告配信やマーケティングのために利用することはありません。
+      </p>
+
+      <a href="./privacy.html">
+        Googleユーザーデータの取り扱いについて詳しく見る
+      </a>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>プレミアムプラン</h2>
+    <div class="detail">
+      <p>
+        紡ぐカレンダーは基本機能を無料で利用できます。
+        プレミアムプランでは、広告の非表示、
+        Googleカレンダー連携、クラウドバックアップ、
+        コラージュ作成などの追加機能を提供します。
+      </p>
+      <p>
+        定期購入の料金や利用条件は、
+        アプリ内およびGoogle Playでご確認ください。
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>プライバシーについて</h2>
+    <div class="detail">
+      <p>
+        利用者の日記や写真などの記録は、
+        基本的に利用者自身の端末内に保存されます。
+        開発者のサーバーへ記録内容を自動送信することはありません。
+      </p>
+      <p>
+        個人情報、Googleユーザーデータ、バックアップ、
+        広告およびデータ削除に関する詳細は、
+        プライバシーポリシーをご確認ください。
+      </p>
+      <a href="./privacy.html">プライバシーポリシーを読む</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>お問い合わせ</h2>
+    <div class="detail">
+      <p>アプリの使い方、不具合、プライバシー等に関するお問い合わせはこちらまでお願いいたします。</p>
+      <p>
+        <a href="mailto:addpick0490@gmail.com">
+          addpick0490@gmail.com
+        </a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>
+    <a href="./privacy.html">プライバシーポリシー</a>
+    ・
+    <a href="https://play.google.com/store/apps/details?id=com.kous.tsumugucalendar">Google Play</a>
+  </p>
+  <p>&copy; 2026 紡ぐカレンダー</p>
+</footer>
+
+</body>
+</html>
